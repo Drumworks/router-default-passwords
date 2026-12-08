@@ -6,13 +6,13 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "ssid.ai router default-credential directory (https://ssid.ai/routers)",
-  "generated_at": "2026-12-07",
-  "model_count": 596,
+  "generated_at": "2026-12-08",
+  "model_count": 616,
   "by_credential_type": {
-    "set-on-setup": 146,
-    "label-unique": 192,
-    "app-only": 57,
-    "static": 201,
+    "set-on-setup": 150,
+    "label-unique": 199,
+    "app-only": 60,
+    "static": 207,
     "unknown": 0
   },
   "no_universal_default_pct": 66,
@@ -20,7 +20,7 @@
   "by_brand": [
     {
       "brand": "Netgear",
-      "models": 41,
+      "models": 43,
       "universal_default_models": 16,
       "no_universal_default": false
     },
@@ -236,6 +236,18 @@
     },
     {
       "brand": "Umniah",
+      "models": 2,
+      "universal_default_models": 2,
+      "no_universal_default": false
+    },
+    {
+      "brand": "Alfa (Lebanon)",
+      "models": 2,
+      "universal_default_models": 2,
+      "no_universal_default": false
+    },
+    {
+      "brand": "Mobicom (Mongolia)",
       "models": 2,
       "universal_default_models": 2,
       "no_universal_default": false
@@ -565,6 +577,18 @@
       "no_universal_default": false
     },
     {
+      "brand": "Moov Africa (Côte d'Ivoire)",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
+      "brand": "ATOM (Myanmar)",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
       "brand": "AVM",
       "models": 16,
       "universal_default_models": 0,
@@ -601,6 +625,12 @@
       "no_universal_default": true
     },
     {
+      "brand": "Fortinet",
+      "models": 6,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
       "brand": "eero",
       "models": 5,
       "universal_default_models": 0,
@@ -631,6 +661,12 @@
       "no_universal_default": true
     },
     {
+      "brand": "Cisco Meraki",
+      "models": 4,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
       "brand": "GL.iNet",
       "models": 4,
       "universal_default_models": 0,
@@ -649,7 +685,7 @@
       "no_universal_default": true
     },
     {
-      "brand": "Fortinet",
+      "brand": "FPT Telecom",
       "models": 4,
       "universal_default_models": 0,
       "no_universal_default": true
@@ -662,12 +698,6 @@
     },
     {
       "brand": "AT&T",
-      "models": 3,
-      "universal_default_models": 0,
-      "no_universal_default": true
-    },
-    {
-      "brand": "Cisco Meraki",
       "models": 3,
       "universal_default_models": 0,
       "no_universal_default": true
@@ -686,12 +716,6 @@
     },
     {
       "brand": "Vodafone Italy",
-      "models": 3,
-      "universal_default_models": 0,
-      "no_universal_default": true
-    },
-    {
-      "brand": "FPT Telecom",
       "models": 3,
       "universal_default_models": 0,
       "no_universal_default": true
@@ -764,6 +788,12 @@
     },
     {
       "brand": "KDDI au Hikari",
+      "models": 2,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "CIG",
       "models": 2,
       "universal_default_models": 0,
       "no_universal_default": true
@@ -1093,12 +1123,6 @@
       "no_universal_default": true
     },
     {
-      "brand": "CIG",
-      "models": 1,
-      "universal_default_models": 0,
-      "no_universal_default": true
-    },
-    {
       "brand": "Ziggo",
       "models": 1,
       "universal_default_models": 0,
@@ -1325,6 +1349,48 @@
       "models": 1,
       "universal_default_models": 0,
       "no_universal_default": true
+    },
+    {
+      "brand": "Ooredoo (Tunisia)",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "MTN (Uganda)",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Unitel (Mongolia)",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Kolbi (ICE)",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Claro Ecuador",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Antel",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Tigo (Colombia)",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
     }
   ],
   "still_shipping_universal_default": [
@@ -1367,6 +1433,26 @@
       "source_url": "https://aiscallcenter.ais.co.th/fb-man-00/",
       "source_name": "AIS Call Center — วิธีเปลี่ยนชื่อและรหัส Wi-Fi (Fibre home HG180)",
       "ssid_url": "https://ssid.ai/routers/ais-fibre-home-hg180"
+    },
+    {
+      "brand": "Alfa (Lebanon)",
+      "model": "Huawei E5577C (mobile hotspot)",
+      "slug": "alfa-lebanon-huawei-e5577c",
+      "default_username": "admin",
+      "default_password": "admin",
+      "source_url": "https://www.alfa.com.lb/en/support/device-settings",
+      "source_name": "Alfa (Lebanon) — official Device Settings support page",
+      "ssid_url": "https://ssid.ai/routers/alfa-lebanon-huawei-e5577c"
+    },
+    {
+      "brand": "Alfa (Lebanon)",
+      "model": "ZTE MF60 (mobile hotspot)",
+      "slug": "alfa-lebanon-zte-mf60",
+      "default_username": "admin",
+      "default_password": "admin",
+      "source_url": "https://www.alfa.com.lb/en/support/device-settings",
+      "source_name": "Alfa (Lebanon) — official Device Settings support page",
+      "ssid_url": "https://ssid.ai/routers/alfa-lebanon-zte-mf60"
     },
     {
       "brand": "Altice Dominicana",
@@ -1467,6 +1553,16 @@
       "source_url": "https://www.asus.com/support/faq/1005263/",
       "source_name": "ASUS official Support FAQ 1005263",
       "ssid_url": "https://ssid.ai/routers/asus-rt-ac68u"
+    },
+    {
+      "brand": "ATOM (Myanmar)",
+      "model": "Home Wireless CPE (Huawei-based, ex-Telenor Myanmar)",
+      "slug": "atom-myanmar-home-wireless",
+      "default_username": "admin",
+      "default_password": "admin",
+      "source_url": "https://broadband.atom.com.mm/faqs",
+      "source_name": "ATOM Myanmar — Home Wireless FAQs (official)",
+      "ssid_url": "https://ssid.ai/routers/atom-myanmar-home-wireless"
     },
     {
       "brand": "Barracuda",
@@ -2097,6 +2193,36 @@
       "source_url": "https://help.mikrotik.com/docs/spaces/QG/pages/111346010/Quick+Guide+-+Chateau+5G+ax",
       "source_name": "MikroTik Documentation — Quick Guide: Chateau 5G ax (official)",
       "ssid_url": "https://ssid.ai/routers/mikrotik-chateau-5g-ax"
+    },
+    {
+      "brand": "Mobicom (Mongolia)",
+      "model": "ZTE H3601 / H3601P (Мобинет)",
+      "slug": "mobicom-mongolia-zte-h3601",
+      "default_username": "admin",
+      "default_password": "admin",
+      "source_url": "https://support.mobicom.mn/zte-h3601",
+      "source_name": "МОБИКОМ КОРПОРАЦИ (Mobicom) — official support: Мобинет ZTE H3601 RESET заавар",
+      "ssid_url": "https://ssid.ai/routers/mobicom-mongolia-zte-h3601"
+    },
+    {
+      "brand": "Mobicom (Mongolia)",
+      "model": "AX1500 (Мобинет mesh WiFi 6)",
+      "slug": "mobicom-mongolia-ax1500",
+      "default_username": "admin",
+      "default_password": "admin",
+      "source_url": "https://support.mobicom.mn/ax1500",
+      "source_name": "МОБИКОМ КОРПОРАЦИ (Mobicom) — official support: Мобинет AX1500 RESET заавар",
+      "ssid_url": "https://ssid.ai/routers/mobicom-mongolia-ax1500"
+    },
+    {
+      "brand": "Moov Africa (Côte d'Ivoire)",
+      "model": "Pocket Wifi (Wimo) / Box 4G",
+      "slug": "moov-africa-cote-divoire-box-4g-wimo",
+      "default_username": "admin",
+      "default_password": "admin",
+      "source_url": "https://www.moov-africa.ci/assistance/comment-modifier-mot-de-passe-pocket-wifi-wimo-box-4g/",
+      "source_name": "Moov Africa Côte d'Ivoire — official support page 'Comment modifier le mot de passe wifi de sa Pocket Wifi ou Box 4G'",
+      "ssid_url": "https://ssid.ai/routers/moov-africa-cote-divoire-box-4g-wimo"
     },
     {
       "brand": "Motorola",
