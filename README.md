@@ -11,7 +11,7 @@ Published by [ssid.ai](https://ssid.ai). Licensed **CC BY 4.0** — use it comme
 it, build on it. Just credit ssid.ai.
 
 <!-- generated:generated-at -->
-Generated 2026-12-12 from the live directory at <https://ssid.ai/routers>.
+Generated 2026-12-13 from the live directory at <https://ssid.ai/routers>.
 <!-- /generated:generated-at -->
 
 ## Files
@@ -96,7 +96,7 @@ are models whose manufacturer publishes a hostname or a DHCP-assigned address in
 ## Which routers still ship a universal default password?
 
 <!-- generated:compliance -->
-**207 of 616 models (34%).** Put the other way: 66% no longer do, as of 2026-12-12. That number is
+**207 of 616 models (34%).** Put the other way: 66% no longer do, as of 2026-12-13. That number is
 the Router Default-Password Compliance Index, and `compliance.json` carries the full breakdown
 plus every one of the 207 models with its username, password and source.
 
@@ -140,9 +140,9 @@ their official manual PDF. Never a forum, never an aggregator, never another pas
   because hardware revisions of the same model differ. The `credential_note` says which.
 <!-- /generated:sourcing -->
 <!-- generated:archive-sourcing -->
-- 296 rows also carry `source_archive_url`, a Wayback Machine copy of the cited page, so the
+- 299 rows also carry `source_archive_url`, a Wayback Machine copy of the cited page, so the
   claim stays checkable after the manufacturer reorganises their site. A daily job works
-  through the rest, so the other 320 are queued rather than skipped. All 616 are sourced
+  through the rest, so the other 317 are queued rather than skipped. All 616 are sourced
   either way — the archive is a second copy of the evidence, never the only one.
 <!-- /generated:archive-sourcing -->
 - A null password is a real answer. Writing `admin` / `admin` for a router that forces a password
@@ -244,7 +244,7 @@ Where the data is thin, here is where:
 - **283 models have no `default_login_host`.** Most manufacturers publish only an IP.
 <!-- /generated:gaps -->
 <!-- generated:archive-gap -->
-- **320 of 616 rows have no `source_archive_url` yet.** A daily job archives a batch at a
+- **317 of 616 rows have no `source_archive_url` yet.** A daily job archives a batch at a
   time, so this shrinks steadily. Some never will: a handful of manufacturers block the
   Wayback crawler outright, and those rows keep their live `source_url` as the only citation.
 <!-- /generated:archive-gap -->

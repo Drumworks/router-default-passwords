@@ -5,7 +5,7 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "ssid.ai router default-credential directory (https://ssid.ai/routers)",
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "model_count": 616,
   "routers": [
     {
@@ -5223,7 +5223,7 @@
       "reset_steps": "Not stated beyond directing customers to the device label; no specific reset procedure is quoted by the source, so none is asserted here.",
       "source_url": "https://www.telekom.hu/lakossagi/ugyintezes/segitunk/szereldmagad-hiba/net",
       "source_name": "Magyar Telekom — Szereld magad (hibaelhárítás, net)",
-      "source_archive_url": null,
+      "source_archive_url": "https://web.archive.org/web/20261212051452/https://www.telekom.hu/lakossagi/ugyintezes/segitunk/szereldmagad-hiba/net",
       "confidence": "medium",
       "last_verified": "2026-12-12",
       "ssid_url": "https://ssid.ai/routers/magyar-telekom-router"
@@ -5243,7 +5243,7 @@
       "reset_steps": "Enter 192.168.1.254 in the browser URL bar. Input 'administrator' as Username, and the router's Serial Number (printed on the device) as Password to log in. If the serial-number password doesn't work, use the physical reset button (hold 5-10 seconds).",
       "source_url": "https://www.maxis.com.my/en/faq/devices/home-internet/devices/",
       "source_name": "Maxis Malaysia — Home Fibre Devices FAQ (official)",
-      "source_archive_url": null,
+      "source_archive_url": "https://web.archive.org/web/20261212051546/https://www.maxis.com.my/en/faq/devices/home-internet/devices/",
       "confidence": "medium",
       "last_verified": "2026-12-12",
       "ssid_url": "https://ssid.ai/routers/maxis-home-fibre-rgw"
@@ -5383,7 +5383,7 @@
       "reset_steps": "Meshforce M3 is set up with the My Mesh app (download it before starting). The default Wi-Fi name and password used to join the main unit during setup are printed on the bottom label of the primary pod. To factory reset, press and hold the reset button on the unit with a pin until the LED indicator blinks, then release and set the system up again in the My Mesh app.",
       "source_url": "https://imeshforce.com/m3/",
       "source_name": "Meshforce M3 Setup Guide",
-      "source_archive_url": null,
+      "source_archive_url": "https://web.archive.org/web/20261212051818/https://imeshforce.com/m3/",
       "confidence": "medium",
       "last_verified": "2026-12-12",
       "ssid_url": "https://ssid.ai/routers/meshforce-m3"
