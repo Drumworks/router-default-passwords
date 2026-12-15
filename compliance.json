@@ -6,13 +6,13 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "ssid.ai router default-credential directory (https://ssid.ai/routers)",
-  "generated_at": "2026-12-14",
-  "model_count": 616,
+  "generated_at": "2026-12-15",
+  "model_count": 637,
   "by_credential_type": {
-    "set-on-setup": 150,
-    "label-unique": 199,
+    "set-on-setup": 154,
+    "label-unique": 207,
     "app-only": 60,
-    "static": 207,
+    "static": 216,
     "unknown": 0
   },
   "no_universal_default_pct": 66,
@@ -97,6 +97,18 @@
       "no_universal_default": false
     },
     {
+      "brand": "SLT (Sri Lanka Telecom)",
+      "models": 4,
+      "universal_default_models": 4,
+      "no_universal_default": false
+    },
+    {
+      "brand": "TRENDnet",
+      "models": 7,
+      "universal_default_models": 3,
+      "no_universal_default": false
+    },
+    {
       "brand": "ARRIS",
       "models": 6,
       "universal_default_models": 3,
@@ -104,6 +116,12 @@
     },
     {
       "brand": "Zain",
+      "models": 4,
+      "universal_default_models": 3,
+      "no_universal_default": false
+    },
+    {
+      "brand": "Teltonika Networks",
       "models": 4,
       "universal_default_models": 3,
       "no_universal_default": false
@@ -127,12 +145,6 @@
       "no_universal_default": false
     },
     {
-      "brand": "SLT (Sri Lanka Telecom)",
-      "models": 3,
-      "universal_default_models": 3,
-      "no_universal_default": false
-    },
-    {
       "brand": "Altice Dominicana",
       "models": 3,
       "universal_default_models": 3,
@@ -140,12 +152,6 @@
     },
     {
       "brand": "Partner (Israel)",
-      "models": 3,
-      "universal_default_models": 3,
-      "no_universal_default": false
-    },
-    {
-      "brand": "Teltonika Networks",
       "models": 3,
       "universal_default_models": 3,
       "no_universal_default": false
@@ -163,7 +169,7 @@
       "no_universal_default": false
     },
     {
-      "brand": "TRENDnet",
+      "brand": "Nayatel",
       "models": 4,
       "universal_default_models": 2,
       "no_universal_default": false
@@ -188,6 +194,12 @@
     },
     {
       "brand": "Buffalo",
+      "models": 2,
+      "universal_default_models": 2,
+      "no_universal_default": false
+    },
+    {
+      "brand": "Wavlink",
       "models": 2,
       "universal_default_models": 2,
       "no_universal_default": false
@@ -331,12 +343,6 @@
       "no_universal_default": false
     },
     {
-      "brand": "Nayatel",
-      "models": 2,
-      "universal_default_models": 1,
-      "no_universal_default": false
-    },
-    {
       "brand": "Actiontec",
       "models": 1,
       "universal_default_models": 1,
@@ -362,12 +368,6 @@
     },
     {
       "brand": "EnGenius",
-      "models": 1,
-      "universal_default_models": 1,
-      "no_universal_default": false
-    },
-    {
-      "brand": "Wavlink",
       "models": 1,
       "universal_default_models": 1,
       "no_universal_default": false
@@ -589,6 +589,36 @@
       "no_universal_default": false
     },
     {
+      "brand": "Netia",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
+      "brand": "Vodafone Romania",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
+      "brand": "Tele2 (Latvia)",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
+      "brand": "devolo",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
+      "brand": "Extreme Networks",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
       "brand": "AVM",
       "models": 16,
       "universal_default_models": 0,
@@ -596,7 +626,7 @@
     },
     {
       "brand": "Grandstream",
-      "models": 9,
+      "models": 10,
       "universal_default_models": 0,
       "no_universal_default": true
     },
@@ -787,6 +817,12 @@
       "no_universal_default": true
     },
     {
+      "brand": "H3C",
+      "models": 2,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
       "brand": "KDDI au Hikari",
       "models": 2,
       "universal_default_models": 0,
@@ -848,6 +884,12 @@
     },
     {
       "brand": "Open Mesh (Datto Networking)",
+      "models": 2,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Bezeq",
       "models": 2,
       "universal_default_models": 0,
       "no_universal_default": true
@@ -1040,12 +1082,6 @@
     },
     {
       "brand": "HKBN",
-      "models": 1,
-      "universal_default_models": 0,
-      "no_universal_default": true
-    },
-    {
-      "brand": "H3C",
       "models": 1,
       "universal_default_models": 0,
       "no_universal_default": true
@@ -1388,6 +1424,30 @@
     },
     {
       "brand": "Tigo (Colombia)",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Elisa",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "YouSee",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Nova (Greece)",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Digi International",
       "models": 1,
       "universal_default_models": 0,
       "no_universal_default": true
@@ -1835,6 +1895,16 @@
       "ssid_url": "https://ssid.ai/routers/d-link-dir-x3260"
     },
     {
+      "brand": "devolo",
+      "model": "WiFi 6 Repeater 3000",
+      "slug": "devolo-wifi-6-repeater-3000",
+      "default_username": null,
+      "default_password": null,
+      "source_url": "https://www.devolo.de/media/8c/d6/8c/1753865811/Manual_devolo_WiFi_6_Repeater_3000_DE_EN_FR_NL.pdf",
+      "source_name": "devolo WiFi 6 Repeater 3000 official user manual (devolo.de)",
+      "ssid_url": "https://ssid.ai/routers/devolo-wifi-6-repeater-3000"
+    },
+    {
       "brand": "Digi (RCS-RDS)",
       "model": "Huawei HG8147X6",
       "slug": "digi-romania-huawei-hg8147x6",
@@ -1983,6 +2053,16 @@
       "source_url": "https://support.etisalat.ae/en/system/docs/personal/manual/AztechHW550_3G_DetailedConfigurationManual_Normal.pdf",
       "source_name": "Etisalat UAE — Aztech HW550-3G Configuration Manual",
       "ssid_url": "https://ssid.ai/routers/etisalat-aztech-hw550-3g"
+    },
+    {
+      "brand": "Extreme Networks",
+      "model": "AP510e",
+      "slug": "extreme-networks-ap510e",
+      "default_username": "admin",
+      "default_password": "admin123",
+      "source_url": "https://documentation.extremenetworks.com/WiNG/7.3.1/APSRG/GUID-5FE5A53E-1456-4A0B-B4E3-2481692594E0.shtml",
+      "source_name": "Extreme Networks WiNG Access Point System Reference Guide",
+      "ssid_url": "https://ssid.ai/routers/extreme-networks-ap510e"
     },
     {
       "brand": "Hitron",
@@ -2255,6 +2335,16 @@
       "ssid_url": "https://ssid.ai/routers/nayatel-huawei-eg8147x6-dual-band-ont"
     },
     {
+      "brand": "Nayatel",
+      "model": "Huawei HG8247 (Single-band GPON ONT)",
+      "slug": "nayatel-huawei-hg8247",
+      "default_username": "root",
+      "default_password": "admin",
+      "source_url": "https://appstorage.nayatel.com/NayatelWebsiteMedia/Doc/single_band_ont.pdf",
+      "source_name": "Nayatel — Huawei GPON (Single-band ONT) User Manual (HG8247/HG8247T/HG8247H)",
+      "ssid_url": "https://ssid.ai/routers/nayatel-huawei-hg8247"
+    },
+    {
       "brand": "NetComm",
       "model": "NF18ACV",
       "slug": "netcomm-nf18acv",
@@ -2483,6 +2573,16 @@
       "source_url": "https://www.netgear.com/business/wifi/mesh/orbiprologin/",
       "source_name": "NETGEAR Business — Orbi Pro Login",
       "ssid_url": "https://ssid.ai/routers/netgear-orbi-pro-sxk80"
+    },
+    {
+      "brand": "Netia",
+      "model": "Netia Spot",
+      "slug": "netia-spot",
+      "default_username": "user",
+      "default_password": "user",
+      "source_url": "https://www.netia.pl/pl/male-firmy/pomoc/pomoc-techniczna-i-awarie/internet-stacjonarny/urzadzenia/netia-spot/rozwiazywanie-najczestszych-problemow/jak-zalogowac-sie-na-router",
+      "source_name": "Netia official support — Jak zalogować się na router (Netia Spot)",
+      "ssid_url": "https://ssid.ai/routers/netia-spot"
     },
     {
       "brand": "NOW Broadband",
@@ -2825,6 +2925,16 @@
       "ssid_url": "https://ssid.ai/routers/slt-zte-zxhn-h108l"
     },
     {
+      "brand": "SLT (Sri Lanka Telecom)",
+      "model": "ZTE ZXHN H108L",
+      "slug": "slt-sri-lanka-zte-zxhn-h108l",
+      "default_username": "admin",
+      "default_password": "$LT@sltbb",
+      "source_url": "https://www.slt.lk/sites/default/files/files/downloads/general_downloads/ZTE-ZXHN-H108L-English.pdf",
+      "source_name": "Sri Lanka Telecom (SLT) official ZTE ZXHN H108L setup guide",
+      "ssid_url": "https://ssid.ai/routers/slt-sri-lanka-zte-zxhn-h108l"
+    },
+    {
       "brand": "SoftBank",
       "model": "Air Terminal 5 (also covers 2/3/4/4 NEXT)",
       "slug": "softbank-air-terminal-5",
@@ -2943,6 +3053,16 @@
       "source_url": "https://ayudaizzi.izzi.mx/hc/es/articles/4407983712666-Conoce-tu-usuario-y-contrase%C3%B1a-de-tu-m%C3%B3dem-izzi",
       "source_name": "Ayuda izzi — Conoce tu usuario y contraseña de tu módem izzi",
       "ssid_url": "https://ssid.ai/routers/izzi-technicolor-tc8305c"
+    },
+    {
+      "brand": "Tele2 (Latvia)",
+      "model": "ZTE MF286",
+      "slug": "tele2-latvia-zte-mf286",
+      "default_username": null,
+      "default_password": "admin",
+      "source_url": "https://www.tele2.lv/file/66a86228dca602f84d20caae76a88266/T2-Router_ZTE_MF286_LV_sep18.pdf",
+      "source_name": "Tele2 Latvia official user manual — ZTE MF286 (Sāksim!)",
+      "ssid_url": "https://ssid.ai/routers/tele2-latvia-zte-mf286"
     },
     {
       "brand": "Telia (Finland)",
@@ -3155,6 +3275,16 @@
       "ssid_url": "https://ssid.ai/routers/trendnet-tew-825dap"
     },
     {
+      "brand": "TRENDnet",
+      "model": "TEW-691GR",
+      "slug": "trendnet-tew-691gr",
+      "default_username": "admin",
+      "default_password": null,
+      "source_url": "https://www.trendnet.com/support/view-faq.asp?ToDo=view&questId=2470&catId=625",
+      "source_name": "TRENDnet Support FAQ — What is the default username and password on the router? (TEW-691GR)",
+      "ssid_url": "https://ssid.ai/routers/trendnet-tew-691gr"
+    },
+    {
       "brand": "Türk Telekom",
       "model": "Home Gateway (factory default)",
       "slug": "turk-telekom-home-gateway",
@@ -3295,6 +3425,16 @@
       "ssid_url": "https://ssid.ai/routers/vodafone-egypt-home-wireless-router"
     },
     {
+      "brand": "Vodafone Romania",
+      "model": "3G Broadband Router (Office Connect family)",
+      "slug": "vodafone-romania-3g-broadband-router",
+      "default_username": "admin",
+      "default_password": "admin",
+      "source_url": "https://www.vodafone.ro/libs/documents/digital_asset/v127395.pdf",
+      "source_name": "Vodafone Romania official Quick Use Guide — 3G Broadband Router",
+      "ssid_url": "https://ssid.ai/routers/vodafone-romania-3g-broadband-router"
+    },
+    {
       "brand": "WatchGuard",
       "model": "Firebox T20 / T20-W",
       "slug": "watchguard-firebox-t20-t20w",
@@ -3343,6 +3483,16 @@
       "source_url": "https://www.wavlink.com/en_us/faq/details/How-to-log-into-web-based-management-page-of-my-WAVLINK-router.html",
       "source_name": "Wavlink Official FAQ - How to log into the web-based management page of my WAVLINK router",
       "ssid_url": "https://ssid.ai/routers/wavlink-wl-wn533a8"
+    },
+    {
+      "brand": "Wavlink",
+      "model": "AERIAL D6X (WL-WN583AX3)",
+      "slug": "wavlink-aerial-d6x-wn583ax3",
+      "default_username": "admin",
+      "default_password": "admin",
+      "source_url": "https://www.wavlink.com/en_us/product/WL-WN583AX3.html",
+      "source_name": "Wavlink AERIAL D6X product page + Wavlink FAQ: How to log into the web-based management page",
+      "ssid_url": "https://ssid.ai/routers/wavlink-aerial-d6x-wn583ax3"
     },
     {
       "brand": "WE (Telecom Egypt)",
