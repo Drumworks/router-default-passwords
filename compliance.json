@@ -6,13 +6,13 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "ssid.ai router default-credential directory (https://ssid.ai/routers)",
-  "generated_at": "2026-12-21",
-  "model_count": 637,
+  "generated_at": "2026-12-22",
+  "model_count": 658,
   "by_credential_type": {
-    "set-on-setup": 154,
-    "label-unique": 207,
-    "app-only": 60,
-    "static": 216,
+    "set-on-setup": 157,
+    "label-unique": 215,
+    "app-only": 61,
+    "static": 225,
     "unknown": 0
   },
   "no_universal_default_pct": 66,
@@ -38,7 +38,7 @@
     },
     {
       "brand": "D-Link",
-      "models": 15,
+      "models": 16,
       "universal_default_models": 8,
       "no_universal_default": false
     },
@@ -57,6 +57,12 @@
     {
       "brand": "Zyxel",
       "models": 11,
+      "universal_default_models": 6,
+      "no_universal_default": false
+    },
+    {
+      "brand": "Teltonika Networks",
+      "models": 7,
       "universal_default_models": 6,
       "no_universal_default": false
     },
@@ -121,12 +127,6 @@
       "no_universal_default": false
     },
     {
-      "brand": "Teltonika Networks",
-      "models": 4,
-      "universal_default_models": 3,
-      "no_universal_default": false
-    },
-    {
       "brand": "Hitron",
       "models": 3,
       "universal_default_models": 3,
@@ -163,13 +163,13 @@
       "no_universal_default": false
     },
     {
-      "brand": "SaskTel",
-      "models": 4,
+      "brand": "Nayatel",
+      "models": 5,
       "universal_default_models": 2,
       "no_universal_default": false
     },
     {
-      "brand": "Nayatel",
+      "brand": "SaskTel",
       "models": 4,
       "universal_default_models": 2,
       "no_universal_default": false
@@ -338,6 +338,12 @@
     },
     {
       "brand": "Digicel",
+      "models": 2,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
+      "brand": "devolo",
       "models": 2,
       "universal_default_models": 1,
       "no_universal_default": false
@@ -607,13 +613,43 @@
       "no_universal_default": false
     },
     {
-      "brand": "devolo",
+      "brand": "Extreme Networks",
       "models": 1,
       "universal_default_models": 1,
       "no_universal_default": false
     },
     {
-      "brand": "Extreme Networks",
+      "brand": "MEO (Altice Portugal)",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
+      "brand": "A1 Croatia (A1 Hrvatska)",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
+      "brand": "Movistar (Chile)",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
+      "brand": "PLDT",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
+      "brand": "Allied Telesis",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
+      "brand": "MTN Ghana",
       "models": 1,
       "universal_default_models": 1,
       "no_universal_default": false
@@ -853,6 +889,12 @@
       "no_universal_default": true
     },
     {
+      "brand": "NOS",
+      "models": 2,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
       "brand": "KPN",
       "models": 2,
       "universal_default_models": 0,
@@ -877,6 +919,12 @@
       "no_universal_default": true
     },
     {
+      "brand": "Vodafone (Spain)",
+      "models": 2,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
       "brand": "Community Fibre",
       "models": 2,
       "universal_default_models": 0,
@@ -890,6 +938,12 @@
     },
     {
       "brand": "Bezeq",
+      "models": 2,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Hathway",
       "models": 2,
       "universal_default_models": 0,
       "no_universal_default": true
@@ -1189,12 +1243,6 @@
       "no_universal_default": true
     },
     {
-      "brand": "NOS",
-      "models": 1,
-      "universal_default_models": 0,
-      "no_universal_default": true
-    },
-    {
       "brand": "Telkom Indonesia",
       "models": 1,
       "universal_default_models": 0,
@@ -1268,12 +1316,6 @@
     },
     {
       "brand": "WorldLink (Nepal)",
-      "models": 1,
-      "universal_default_models": 0,
-      "no_universal_default": true
-    },
-    {
-      "brand": "Vodafone (Spain)",
       "models": 1,
       "universal_default_models": 0,
       "no_universal_default": true
@@ -1451,6 +1493,36 @@
       "models": 1,
       "universal_default_models": 0,
       "no_universal_default": true
+    },
+    {
+      "brand": "Jazztel (Orange España)",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Hrvatski Telekom (HT)",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Telia Eesti",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Arris",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Smile Communications",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
     }
   ],
   "still_shipping_universal_default": [
@@ -1463,6 +1535,16 @@
       "source_url": "https://www.3bb.co.th/supportcenter/uploads/Manual/NT3bb-4PWN-137_240418.pdf",
       "source_name": "3BB (Triple T Broadband) — NT3bb-4PWN-137 คู่มือการใช้งาน (official user manual PDF)",
       "ssid_url": "https://ssid.ai/routers/3bb-thailand-nt3bb-4pwn-137"
+    },
+    {
+      "brand": "A1 Croatia (A1 Hrvatska)",
+      "model": "Homebox/Officebox (ZTE MF283V)",
+      "slug": "a1-croatia-homebox-officebox-zte-mf283v",
+      "default_username": null,
+      "default_password": "admin",
+      "source_url": "https://ssc.a1.hr/documents/10307706/46066046/HBOB-ZTE+MF283V-Upute.pdf/7b46711a-600a-240a-0a9b-cafd0d2e80b2",
+      "source_name": "A1 Hrvatska — Homebox/Officebox ZTE MF283V Priručnik za korisnike (official PDF)",
+      "ssid_url": "https://ssid.ai/routers/a1-croatia-homebox-officebox-zte-mf283v"
     },
     {
       "brand": "Actiontec",
@@ -1513,6 +1595,16 @@
       "source_url": "https://www.alfa.com.lb/en/support/device-settings",
       "source_name": "Alfa (Lebanon) — official Device Settings support page",
       "ssid_url": "https://ssid.ai/routers/alfa-lebanon-zte-mf60"
+    },
+    {
+      "brand": "Allied Telesis",
+      "model": "AT-AR3050S / AT-AR4050S",
+      "slug": "alliedtelesis-ar3050s-ar4050s",
+      "default_username": "manager",
+      "default_password": "friend",
+      "source_url": "https://www.alliedtelesis.com/sites/default/files/documents/installation-guides/ar3050s_ar4050s_install_guide_rev_a-1.pdf",
+      "source_name": "Allied Telesis AT-AR3050S/AT-AR4050S Installation Guide (C613-04069-00 REV A)",
+      "ssid_url": "https://ssid.ai/routers/alliedtelesis-ar3050s-ar4050s"
     },
     {
       "brand": "Altice Dominicana",
@@ -2265,6 +2357,16 @@
       "ssid_url": "https://ssid.ai/routers/megacable-motorola-sbg900"
     },
     {
+      "brand": "MEO (Altice Portugal)",
+      "model": "FiberGateway GR241AG",
+      "slug": "meo-portugal-fibergateway-gr241ag",
+      "default_username": "meo",
+      "default_password": "meo",
+      "source_url": "https://conteudos.meo.pt/meo/Documentos/Condicoes-Utilizacao-Site/Caracteristicas-MEOFiberGateway.pdf",
+      "source_name": "MEO / Altice Labs — FiberGateway GR241AG User Manual (official PDF)",
+      "ssid_url": "https://ssid.ai/routers/meo-portugal-fibergateway-gr241ag"
+    },
+    {
       "brand": "MikroTik",
       "model": "Chateau 5G ax",
       "slug": "mikrotik-chateau-5g-ax",
@@ -2315,6 +2417,16 @@
       "ssid_url": "https://ssid.ai/routers/motorola-mb8611"
     },
     {
+      "brand": "Movistar (Chile)",
+      "model": "Technicolor TG789vn v3",
+      "slug": "movistar-cl-technicolor-tg789vn-v3",
+      "default_username": "user",
+      "default_password": "admin",
+      "source_url": "https://ww2.movistar.cl/repositorio/pdf/Manual%20Usuario%20Technicolor%20TG789vn.pdf",
+      "source_name": "Movistar Chile — Manual del Usuario Technicolor TG-789vn v3 (ww2.movistar.cl)",
+      "ssid_url": "https://ssid.ai/routers/movistar-cl-technicolor-tg789vn-v3"
+    },
+    {
       "brand": "MTN",
       "model": "Broadband Router / 4G Broadband Router (MiFi)",
       "slug": "mtn-nigeria-broadband-router",
@@ -2323,6 +2435,16 @@
       "source_url": "https://www.mtn.ng/helppersonal/broadband-router-how-to-guide/",
       "source_name": "MTN Nigeria — Broadband Router How-To-Guide (official support)",
       "ssid_url": "https://ssid.ai/routers/mtn-nigeria-broadband-router"
+    },
+    {
+      "brand": "MTN Ghana",
+      "model": "4G/5G TurboNet Router / MiFi",
+      "slug": "mtn-ghana-turbonet-router",
+      "default_username": "admin",
+      "default_password": "admin",
+      "source_url": "https://help-center.mtn.com.gh/hc/en-us/articles/4409632771602-How-do-I-change-my-Router-or-MiFi-password",
+      "source_name": "MTN Ghana Help Center",
+      "ssid_url": "https://ssid.ai/routers/mtn-ghana-turbonet-router"
     },
     {
       "brand": "Nayatel",
@@ -2845,6 +2967,16 @@
       "ssid_url": "https://ssid.ai/routers/peplink-max-transit-duo-pro"
     },
     {
+      "brand": "PLDT",
+      "model": "HOMEREPEATER Wireless-N Repeater (PROLiNK OEM)",
+      "slug": "pldt-homerepeater-wireless-n-repeater",
+      "default_username": "admin",
+      "default_password": "1234",
+      "source_url": "https://pldthome.com/docs/default-source/default-document-library/pldt_prolinkwifirepeater_quickstartguideb1970f6f60a76f15a26fff000085f869.pdf",
+      "source_name": "PLDT Home — PLDT HOMEREPEATER Wireless-N Repeater Quick Installation Guide (pldthome.com)",
+      "ssid_url": "https://ssid.ai/routers/pldt-homerepeater-wireless-n-repeater"
+    },
+    {
       "brand": "Prolink",
       "model": "Hurricane 6300G (Globe At Home)",
       "slug": "globe-prolink-hurricane-6300g",
@@ -3143,6 +3275,36 @@
       "source_url": "https://wiki.teltonika-networks.com/view/RUTX50_Device_Recovery_Options",
       "source_name": "Teltonika Networks Wiki — RUTX50 Device Recovery Options (official)",
       "ssid_url": "https://ssid.ai/routers/teltonika-rutx50"
+    },
+    {
+      "brand": "Teltonika Networks",
+      "model": "RUT142 (Compact LTE Cat4 Industrial Router)",
+      "slug": "teltonika-rut142",
+      "default_username": "admin",
+      "default_password": "admin01",
+      "source_url": "https://wiki.teltonika-networks.com/view/RUT142_Device_Recovery_Options",
+      "source_name": "Teltonika Networks Wiki — RUT142 Device Recovery Options",
+      "ssid_url": "https://ssid.ai/routers/teltonika-rut142"
+    },
+    {
+      "brand": "Teltonika Networks",
+      "model": "RUT300 (Wired Industrial Router)",
+      "slug": "teltonika-rut300",
+      "default_username": "admin",
+      "default_password": "admin01",
+      "source_url": "https://wiki.teltonika-networks.com/view/RUT300_Device_Recovery_Options",
+      "source_name": "Teltonika Networks Wiki — RUT300 Device Recovery Options",
+      "ssid_url": "https://ssid.ai/routers/teltonika-rut300"
+    },
+    {
+      "brand": "Teltonika Networks",
+      "model": "RUT956 (Dual-SIM Industrial Cellular Router)",
+      "slug": "teltonika-rut956",
+      "default_username": "admin",
+      "default_password": "admin01",
+      "source_url": "https://wiki.teltonika-networks.com/view/RUT956_Device_Recovery_Options",
+      "source_name": "Teltonika Networks Wiki — RUT956 Device Recovery Options",
+      "ssid_url": "https://ssid.ai/routers/teltonika-rut956"
     },
     {
       "brand": "Tigo (Honduras)",
