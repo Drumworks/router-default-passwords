@@ -6,13 +6,13 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "ssid.ai router default-credential directory (https://ssid.ai/routers)",
-  "generated_at": "2026-12-28",
-  "model_count": 658,
+  "generated_at": "2026-12-29",
+  "model_count": 686,
   "by_credential_type": {
-    "set-on-setup": 157,
-    "label-unique": 215,
-    "app-only": 61,
-    "static": 225,
+    "set-on-setup": 158,
+    "label-unique": 233,
+    "app-only": 62,
+    "static": 233,
     "unknown": 0
   },
   "no_universal_default_pct": 66,
@@ -175,6 +175,12 @@
       "no_universal_default": false
     },
     {
+      "brand": "WOW! (WideOpenWest)",
+      "models": 4,
+      "universal_default_models": 2,
+      "no_universal_default": false
+    },
+    {
       "brand": "Comfast",
       "models": 3,
       "universal_default_models": 2,
@@ -188,6 +194,12 @@
     },
     {
       "brand": "TIM (Brasil)",
+      "models": 3,
+      "universal_default_models": 2,
+      "no_universal_default": false
+    },
+    {
+      "brand": "CelcomDigi",
       "models": 3,
       "universal_default_models": 2,
       "no_universal_default": false
@@ -344,6 +356,12 @@
     },
     {
       "brand": "devolo",
+      "models": 2,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
+      "brand": "Airband",
       "models": 2,
       "universal_default_models": 1,
       "no_universal_default": false
@@ -655,6 +673,24 @@
       "no_universal_default": false
     },
     {
+      "brand": "PŸUR (Tele Columbus)",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
+      "brand": "A1 Bulgaria",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
+      "brand": "Ting Internet",
+      "models": 1,
+      "universal_default_models": 1,
+      "no_universal_default": false
+    },
+    {
       "brand": "AVM",
       "models": 16,
       "universal_default_models": 0,
@@ -668,6 +704,12 @@
     },
     {
       "brand": "Tenda",
+      "models": 7,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Fortinet",
       "models": 7,
       "universal_default_models": 0,
       "no_universal_default": true
@@ -691,13 +733,13 @@
       "no_universal_default": true
     },
     {
-      "brand": "Fortinet",
-      "models": 6,
+      "brand": "eero",
+      "models": 5,
       "universal_default_models": 0,
       "no_universal_default": true
     },
     {
-      "brand": "eero",
+      "brand": "Cisco Meraki",
       "models": 5,
       "universal_default_models": 0,
       "no_universal_default": true
@@ -722,12 +764,6 @@
     },
     {
       "brand": "Synology",
-      "models": 4,
-      "universal_default_models": 0,
-      "no_universal_default": true
-    },
-    {
-      "brand": "Cisco Meraki",
       "models": 4,
       "universal_default_models": 0,
       "no_universal_default": true
@@ -788,6 +824,12 @@
     },
     {
       "brand": "Starry",
+      "models": 3,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Zzoomm",
       "models": 3,
       "universal_default_models": 0,
       "no_universal_default": true
@@ -944,6 +986,24 @@
     },
     {
       "brand": "Hathway",
+      "models": 2,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Brsk",
+      "models": 2,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "YouFibre",
+      "models": 2,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Hyperoptic",
       "models": 2,
       "universal_default_models": 0,
       "no_universal_default": true
@@ -1523,6 +1583,36 @@
       "models": 1,
       "universal_default_models": 0,
       "no_universal_default": true
+    },
+    {
+      "brand": "M-net",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Proximus",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Telenet",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Toob",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
+    },
+    {
+      "brand": "Gigaclear",
+      "models": 1,
+      "universal_default_models": 0,
+      "no_universal_default": true
     }
   ],
   "still_shipping_universal_default": [
@@ -1535,6 +1625,16 @@
       "source_url": "https://www.3bb.co.th/supportcenter/uploads/Manual/NT3bb-4PWN-137_240418.pdf",
       "source_name": "3BB (Triple T Broadband) — NT3bb-4PWN-137 คู่มือการใช้งาน (official user manual PDF)",
       "ssid_url": "https://ssid.ai/routers/3bb-thailand-nt3bb-4pwn-137"
+    },
+    {
+      "brand": "A1 Bulgaria",
+      "model": "NET BOX (ZTE MF293N)",
+      "slug": "a1-bulgaria-netbox-zte-mf293n",
+      "default_username": null,
+      "default_password": "A1netbox",
+      "source_url": "https://help.a1.bg/internet/settings/wi-fi-advanced/zte-mf293n/name-pass",
+      "source_name": "A1 Помощник (A1 Bulgaria official help) — ZTE MF293N",
+      "ssid_url": "https://ssid.ai/routers/a1-bulgaria-netbox-zte-mf293n"
     },
     {
       "brand": "A1 Croatia (A1 Hrvatska)",
@@ -1555,6 +1655,16 @@
       "source_url": "https://www.verizon.com/content/dam/verizon/support/consumer/documents/actiontecr1408usermanual.pdf",
       "source_name": "Verizon Actiontec Router User Manual (official PDF)",
       "ssid_url": "https://ssid.ai/routers/actiontec-mi424wr"
+    },
+    {
+      "brand": "Airband",
+      "model": "Cambium cnPilot R200P",
+      "slug": "airband-cambium-cnpilot-r200p",
+      "default_username": "user",
+      "default_password": "user",
+      "source_url": "https://www.airband.co.uk/wp-content/uploads/2017/06/Router-Setup-Guide.pdf",
+      "source_name": "Airband — Router Guide, Cambium cnPilot R200P",
+      "ssid_url": "https://ssid.ai/routers/airband-cambium-cnpilot-r200p"
     },
     {
       "brand": "Airtel",
@@ -1825,6 +1935,26 @@
       "source_url": "https://www.cambiumnetworks.com/wp-content/uploads/2021/07/cnPilot-Home-Router_User-Guide_System-Release-4.8.pdf",
       "source_name": "Cambium Networks — cnPilot Home Router User Guide, System Release 4.8 (official PDF)",
       "ssid_url": "https://ssid.ai/routers/cambium-cnpilot-r201"
+    },
+    {
+      "brand": "CelcomDigi",
+      "model": "TP-Link EX510 (CelcomDigi router)",
+      "slug": "celcomdigi-tp-link-ex510",
+      "default_username": "customer",
+      "default_password": "celcomdigi123",
+      "source_url": "https://help.celcomdigi.com/en/support/solutions/articles/70000670940-how-to-change-wifi-name-and-password-identify-router-model",
+      "source_name": "CelcomDigi Help Centre — \"How To Change WiFi Name And Password & Identify Router Model\"",
+      "ssid_url": "https://ssid.ai/routers/celcomdigi-tp-link-ex510"
+    },
+    {
+      "brand": "CelcomDigi",
+      "model": "TP-Link EX820 (EX820v, CelcomDigi router)",
+      "slug": "celcomdigi-tp-link-ex820",
+      "default_username": "customer",
+      "default_password": "celcomdigi123",
+      "source_url": "https://help.celcomdigi.com/en/support/solutions/articles/70000670940-how-to-change-wifi-name-and-password-identify-router-model",
+      "source_name": "CelcomDigi Help Centre — \"How To Change WiFi Name And Password & Identify Router Model\"",
+      "ssid_url": "https://ssid.ai/routers/celcomdigi-tp-link-ex820"
     },
     {
       "brand": "Chunghwa Telecom (Taiwan)",
@@ -2987,6 +3117,16 @@
       "ssid_url": "https://ssid.ai/routers/globe-prolink-hurricane-6300g"
     },
     {
+      "brand": "PŸUR (Tele Columbus)",
+      "model": "WLAN-Kabelbox 7485E (Compal/Vantiva CH7485E)",
+      "slug": "pyur-wlan-kabelbox-7485e",
+      "default_username": "admin",
+      "default_password": "tc",
+      "source_url": "https://assets.ctfassets.net/3fjzr649vuly/upORX6axzeAIwTHcQnyZS/0ce8ff66d7427f59ad212b90ed3a2a20/WLAN-Kabelbox_CH7485E_Bedienungsanleitung.pdf",
+      "source_name": "PŸUR — Handbuch für Ihre WLAN-Kabelbox 7485E",
+      "ssid_url": "https://ssid.ai/routers/pyur-wlan-kabelbox-7485e"
+    },
+    {
       "brand": "Rogers",
       "model": "Rogers Ignite — Hitron CODA modem (CODA-4582/4680)",
       "slug": "rogers-ignite-hitron-coda",
@@ -3357,6 +3497,16 @@
       "ssid_url": "https://ssid.ai/routers/tim-hub-modem-it"
     },
     {
+      "brand": "Ting Internet",
+      "model": "Zyxel EMG3425-Q10A",
+      "slug": "ting-zyxel-emg3425-q10a",
+      "default_username": "admin",
+      "default_password": "1234",
+      "source_url": "https://help.ting.com/hc/en-us/articles/223513348-ZyXEL-EMG3425-Setup-and-Troubleshooting-Guide",
+      "source_name": "Ting Internet Help Center — ZyXEL EMG3425 Setup and Troubleshooting Guide",
+      "ssid_url": "https://ssid.ai/routers/ting-zyxel-emg3425-q10a"
+    },
+    {
       "brand": "Totalplay",
       "model": "Fibra ONT/Router",
       "slug": "totalplay-fibra-router",
@@ -3675,6 +3825,26 @@
       "source_url": "https://www.wom.cl/centro-de-ayuda/como-accedo-a-la-configuracion-de-mi-modem-alcatel/",
       "source_name": "WOM Chile Centro de Ayuda — Configuración modem Alcatel",
       "ssid_url": "https://ssid.ai/routers/wom-chile-alcatel-mw45"
+    },
+    {
+      "brand": "WOW! (WideOpenWest)",
+      "model": "Arris Touchstone DG2470 / DG3270 / TG2472 family",
+      "slug": "wow-arris-dg2470-dg3270-tg2472-family",
+      "default_username": "admin",
+      "default_password": "password",
+      "source_url": "https://help.wowway.com/articles/how-do-i-customize-the-wifi-network-name-and-password-of-a-wow-modem",
+      "source_name": "WOW! (WideOpenWest) Help Center",
+      "ssid_url": "https://ssid.ai/routers/wow-arris-dg2470-dg3270-tg2472-family"
+    },
+    {
+      "brand": "WOW! (WideOpenWest)",
+      "model": "Technicolor CGA4234DGW / CGA4234VGW",
+      "slug": "wow-technicolor-cga4234",
+      "default_username": null,
+      "default_password": null,
+      "source_url": "https://help.wowway.com/articles/how-do-i-customize-the-wifi-network-name-and-password-of-a-wow-modem",
+      "source_name": "WOW! (WideOpenWest) Help Center",
+      "ssid_url": "https://ssid.ai/routers/wow-technicolor-cga4234"
     },
     {
       "brand": "Zain",
